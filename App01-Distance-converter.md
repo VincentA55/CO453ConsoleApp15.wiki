@@ -23,10 +23,9 @@ The Application should:
 4. Convert the from distance entered into the to distance using the selected units.
 5. Output the distance in the to distance units.
 ## Design: UML Activity Diagram
-### Stage 1
-![Activity Diagram](https://github.com/BNU-CO453/ConsoleApps15/blob/master/ConsoleAppProject/Images/AD_MilesToFeet.jpg)
-### Stage 3
-![Activity Diagram](https://github.com/BNU-CO453/ConsoleApps15/blob/master/ConsoleAppProject/Images/App01_ActivityDiagram.jpg)
+
+![Activity Diagram](https://github.com/VincentA55/CO453ConsoleApp15/blob/master/ConsoleAppProject/Images/App01_ActivityDiagram.png)
+
 ## Design: UML Class Diagram (10 Marks)
 *The student should add a Class diagram of the completed App01 here*
 ![App01 Class Diagram](https://github.com/BNU-CO453/ConsoleApps15/blob/master/ConsoleAppProject/Images/App01%20Classes.jpg)
