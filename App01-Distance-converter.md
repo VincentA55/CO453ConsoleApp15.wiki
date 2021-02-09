@@ -57,15 +57,9 @@ The Application should:
 ## Invalid Data
 | Test No | Proposed Test | Data Entered | Expected Result | Actual Result | Comments |
 |:---:|-----|------|------|------|------|
-| 01 | Invalid distance | miles = 1.0m | Error Message | Please type in the distance and measurement!
-No valid input!
-Would you like to convert again? | |
-| 02 | Invalid unit | choice = 55 | Error Message | Please type in the distance and measurement!
-No valid input!
-Would you like to convert again? | |
-| 03 | Invalid number | choice = "miles" | Error Message | Please type in the distance and measurement!
-No valid input!
-Would you like to convert again? | |
+| 01 | Invalid distance | miles = 1.0m | Error Message | Please type in the distance and measurement! No valid input! Would you like to convert again? | |
+| 02 | Invalid unit | choice = 55 | Error Message | Please type in the distance and measurement! No valid input! Would you like to convert again? | |
+| 03 | Invalid number | choice = "miles" | Error Message | Please type in the distance and measurement! No valid input! Would you like to convert again? | |
 ## Evaluation (20 Marks)
 *The student should add five limitations or useful extensions that could be added to the application*
 1. Improvement, Extension or limitation
