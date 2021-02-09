@@ -46,20 +46,26 @@ The Application should:
 | 03 | Feet to Miles | feet = 5280 | 1.0 | 0.9962121 Miles | |
 | 04 | Feet to Miles | feet = 10560 | 2.0 |  2 Miles| |
 | 05 | Miles to Metres | miles = 1.0 | 1609.34 | 1609 Meters | |
-| 06 | Miles to Metres | miles = 1.0 | 3218.69 | 1609 Meters | |
-| 07 | Metres to Miles | metres = 1609.34 | 1.0 |  | |
-| 08 | Miles to Metres | metres = 3218.69 | 2.0 |  | |
-| 09 | Metres to Feet | metres = 1.0 | 3.28084 |  | |
-| 10 | Metres to Feet | metres = 2.0 | 6.56168 |  | |
-| 11 | Feet to Metres | feet = 3.28084 | 1.0 |  | |
-| 12 | Feet to Metres | feet = 6.56168 | 2.0 |  | |
+| 06 | Miles to Metres | miles = 2.0 | 3218.69 | 3218 Meters | |
+| 07 | Metres to Miles | metres = 1609.34 | 1.0 | 1.0002112 Miles  | |
+| 08 | Miles to Metres | metres = 3218.69 | 2.0 | 2.000429 Miles | |
+| 09 | Metres to Feet | metres = 1.0 | 3.28084 | 3.281 Feet | |
+| 10 | Metres to Feet | metres = 2.0 | 6.56168 | 6.562 Feet | |
+| 11 | Feet to Metres | feet = 3.28084 | 1.0 |  1.0000000076293947 Meters | |
+| 12 | Feet to Metres | feet = 6.56168 | 2.0 |2.0000000152587893 Meters  | |
 
 ## Invalid Data
 | Test No | Proposed Test | Data Entered | Expected Result | Actual Result | Comments |
 |:---:|-----|------|------|------|------|
-| 01 | Invalid distance | miles = 1.0m | Error Message |  | |
-| 02 | Invalid unit | choice = 55 | Error Message |  | |
-| 03 | Invalid number | choice = "miles" | Error Message |  | |
+| 01 | Invalid distance | miles = 1.0m | Error Message | Please type in the distance and measurement!
+No valid input!
+Would you like to convert again? | |
+| 02 | Invalid unit | choice = 55 | Error Message | Please type in the distance and measurement!
+No valid input!
+Would you like to convert again? | |
+| 03 | Invalid number | choice = "miles" | Error Message | Please type in the distance and measurement!
+No valid input!
+Would you like to convert again? | |
 ## Evaluation (20 Marks)
 *The student should add five limitations or useful extensions that could be added to the application*
 1. Improvement, Extension or limitation
