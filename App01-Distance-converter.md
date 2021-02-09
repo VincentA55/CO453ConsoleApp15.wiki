@@ -60,10 +60,10 @@ The Application should:
 | 01 | Invalid distance | miles = 1.0m | Error Message | Please type in the distance and measurement! No valid input! Would you like to convert again? | |
 | 02 | Invalid unit | choice = 55 | Error Message | Please type in the distance and measurement! No valid input! Would you like to convert again? | |
 | 03 | Invalid number | choice = "miles" | Error Message | Please type in the distance and measurement! No valid input! Would you like to convert again? | |
-## Evaluation (20 Marks)
-*The student should add five limitations or useful extensions that could be added to the application*
-1. Improvement, Extension or limitation
-2. Improvement, Extension or limitation
-3. Improvement, Extension or limitation
-4. Improvement, Extension or limitation
-5. Improvement, Extension or limitation
+## Evaluation (20 Marks) 🥇 
+
+1. Limitation : The users input needs to be very specifically a number followed by a space, then a measurement. Otherwise throws out an exception. 
+2. Extension : Adding in other measurements to choose from.
+3. Improvement : Have the program hold the input for if the user wants to convert it into something else. Also have it hold the output as well.
+4. Improvement : Include borders and more spacing to improve readability. 
+5. Extension : Include some mathematical functions used in the conversion. 
