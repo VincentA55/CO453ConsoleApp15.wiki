@@ -28,7 +28,7 @@ For most adults, BMI gives a good estimate of your weight-related health risks. 
 | Obese Class III | >= 40.0 |
 ## Design
 ### UML Activity Diagram
-![Activity Diagram](https://github.com/BNU-CO453/ConsoleApps15/blob/master/ConsoleAppProject/Images/App02_ActivityDiagram.jpg)
+![Activity Diagram](https://github.com/VincentA55/CO453ConsoleApp15/blob/master/ConsoleAppProject/Images/App02_ActivityDiagram.jpg)
 ### UML Class Diagram (10 Marks)
 *The student should add a full class diagram here*
 ## Testing
