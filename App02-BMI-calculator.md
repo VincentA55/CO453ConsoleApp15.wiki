@@ -31,8 +31,10 @@ For most adults, BMI gives a good estimate of your weight-related health risks. 
 ![Activity Diagram](https://github.com/VincentA55/CO453ConsoleApp15/blob/master/ConsoleAppProject/Images/App02_ActivityDiagram.jpg)
 ### UML Class Diagram (10 Marks)
 *The student should add a full class diagram here*
+![Class Diagram](https://github.com/VincentA55/CO453ConsoleApp15/blob/master/ConsoleAppProject/Images/App02ClassDiagram.png)
 ## Testing
 ### Console Screen Shots (12 Marks)
+![Demo](https://github.com/VincentA55/CO453ConsoleApp15/blob/master/ConsoleAppProject/Images/App02Demo.png)
 *The student should add one or more example screen shot(s) here which shows the application from start to finish*
 1. Starting the Application
 2. Inputting values
