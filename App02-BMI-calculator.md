@@ -56,7 +56,7 @@ For most adults, BMI gives a good estimate of your weight-related health risks. 
 ![BMI Chart](https://github.com/BNU-CO453/ConsoleApps15/blob/master/ConsoleAppProject/Images/BMI_Chart.jpg)
 ### Unit Tests (48 Marks)
 *The student should either create a table of Black Box tests which tests the lowest and highest values for each health category and for each unit system (Metric and Imperial)  24 Unit tests*     
-(https://github.com/VincentA55/CO453ConsoleApp15/blob/master/ConsoleAppProject/Images/App02UnitTesting.png)
+![Unit Testing](https://github.com/VincentA55/CO453ConsoleApp15/blob/master/ConsoleAppProject/Images/App02UnitTesting.png)
 ## Evaluation (20 Marks)
 *The student should add five limitations or useful extensions that could be added to the application*
 1. Improvement, Extension or limitation
