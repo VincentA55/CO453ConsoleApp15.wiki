@@ -25,7 +25,6 @@ The Application should:
 ## Design: UML Activity Diagram
 
 ![Activity Diagram](https://github.com/VincentA55/CO453ConsoleApp15/blob/master/ConsoleAppProject/Images/App01_ActivityDiagram.png)
-
 ## Design: UML Class Diagram (10 Marks)
 *The student should add a Class diagram of the completed App01 here*
 ![App01 Class Diagram](https://github.com/VincentA55/CO453ConsoleApp15/blob/master/ConsoleAppProject/Images/App01ClassDiagram.png)
@@ -53,6 +52,8 @@ The Application should:
 | 10 | Metres to Feet | metres = 2.0 | 6.56168 | 6.562 Feet | |
 | 11 | Feet to Metres | feet = 3.28084 | 1.0 |  1.0000000076293947 Meters | |
 | 12 | Feet to Metres | feet = 6.56168 | 2.0 |2.0000000152587893 Meters  | |
+![Unit Testing](https://github.com/VincentA55/CO453ConsoleApp15/blob/master/ConsoleAppProject/Images/App01UnitTesting.png)
+
 
 ## Invalid Data
 | Test No | Proposed Test | Data Entered | Expected Result | Actual Result | Comments |
