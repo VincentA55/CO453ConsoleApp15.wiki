@@ -60,8 +60,8 @@ For most adults, BMI gives a good estimate of your weight-related health risks. 
 ![Unit Testing](https://github.com/VincentA55/CO453ConsoleApp15/blob/master/ConsoleAppProject/Images/App02UnitTesting2.png)
 ## Evaluation (20 Marks)
 *The student should add five limitations or useful extensions that could be added to the application*
-1. Improvement, Extension or limitation
-2. Improvement, Extension or limitation
-3. Improvement, Extension or limitation
-4. Improvement, Extension or limitation
-5. Improvement, Extension or limitation
+1. Extension : Including more units of measurements to convert from 
+2. Limitation : Missing input check and exception catching in some places
+3. Improvement : Have the bmi be displayed on the same page, without reloading the page 
+4. Improvement : Have more images and symbols to improve the user experience 
+5. Improvement : Save the users details for the bmi so they can come back and check their progression
