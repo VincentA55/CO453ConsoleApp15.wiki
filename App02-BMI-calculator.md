@@ -50,7 +50,7 @@ For most adults, BMI gives a good estimate of your weight-related health risks. 
 
 <img src="https://github.com/VincentA55/CO453ConsoleApp15/blob/master/ConsoleAppProject/Images/AppWebMainPage.png" />    
 <img src="https://github.com/VincentA55/CO453ConsoleApp15/blob/master/ConsoleAppProject/Images/AppWebBMIPage.png" />    
-<img src="https://github.com/BNU-CO453/ConsoleApps15/blob/master/ConsoleAppProject/Images/Web_BMI_Output.jpg" width=400" />     
+<img src="https://github.com/VincentA55/CO453ConsoleApp15/blob/master/ConsoleAppProject/Images/App02WebBMIHealthPage.png" width=400" />     
     
 ### BMI Chart Used
 ![BMI Chart](https://github.com/BNU-CO453/ConsoleApps15/blob/master/ConsoleAppProject/Images/BMI_Chart.jpg)
