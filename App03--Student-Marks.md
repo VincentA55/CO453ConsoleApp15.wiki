@@ -25,7 +25,10 @@ The first version of this application will allow a tutor to enter a single mark 
 ![Class Diagram](https://github.com/VincentA55/CO453ConsoleApp15/blob/master/ConsoleAppProject/Images/App03ClassDiagram.png)
 ## Testing
 ### Example Screen Shots (36 Marks)
-*Screen shots to be inserted by the student, should include examples of each of the features and the student's name*
+![Example](https://github.com/VincentA55/CO453ConsoleApp15/blob/master/ConsoleAppProject/Images/App03Example1.png)
+
+![Example](https://github.com/VincentA55/CO453ConsoleApp15/blob/master/ConsoleAppProject/Images/App03Example2.png)
+
 ### Results of Unit Testing (44 Marks)
 *Unit testing screen shot to be inserted by the student*
 ## Evaluation (20 Marks)
