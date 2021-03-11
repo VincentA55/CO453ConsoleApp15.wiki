@@ -37,6 +37,6 @@ This giveGiveMarksTesting() method gives every student a random mark between 0 a
 *The student should add five limitations or useful extensions that could be added to the application*
 1. Improvement : Adding Grade descriptions to a students stats
 2. Extension : Option to remove students or add new ones
-3. Limitation : Unable to input grades for a specific student
+3. Extension: Unable to input grades for a specific student
 4. Improvement : Include a method to input grades for all student at once for testing purposes
 5. Improvement : Different colour depending on the grade
