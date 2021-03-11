@@ -32,7 +32,7 @@ This giveGiveMarksTesting() method gives every student a random mark between 0 a
 ![Example](https://github.com/VincentA55/CO453ConsoleApp15/blob/master/ConsoleAppProject/Images/App03Example2.png)
 
 ### Results of Unit Testing (44 Marks)
-*Unit testing screen shot to be inserted by the student*
+![Testing](https://github.com/VincentA55/CO453ConsoleApp15/blob/master/ConsoleAppProject/Images/App03Testing1.png)
 ## Evaluation (20 Marks)
 *The student should add five limitations or useful extensions that could be added to the application*
 1. Improvement : Adding Grade descriptions to a students stats
