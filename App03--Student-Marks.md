@@ -28,6 +28,7 @@ The first version of this application will allow a tutor to enter a single mark 
 ![Example](https://github.com/VincentA55/CO453ConsoleApp15/blob/master/ConsoleAppProject/Images/App03Example1.png)
 
 This giveGiveMarksTesting() method gives every student a random mark between 0 and 101, for testing purposes
+
 ![Example](https://github.com/VincentA55/CO453ConsoleApp15/blob/master/ConsoleAppProject/Images/App03Example2.png)
 
 ### Results of Unit Testing (44 Marks)
@@ -35,7 +36,7 @@ This giveGiveMarksTesting() method gives every student a random mark between 0 a
 ## Evaluation (20 Marks)
 *The student should add five limitations or useful extensions that could be added to the application*
 1. Improvement : Adding Grade descriptions to a students stats
-2. Extension : Option to remove students of add new ones
+2. Extension : Option to remove students or add new ones
 3. Limitation : Unable to input grades for a specific student
 4. Improvement : Include a method to input grades for all student at once for testing purposes
 5. Improvement : Different colour depending on the grade
