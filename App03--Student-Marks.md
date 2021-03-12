@@ -27,9 +27,15 @@ The first version of this application will allow a tutor to enter a single mark 
 ### Example Screen Shots (36 Marks)
 ![Example](https://github.com/VincentA55/CO453ConsoleApp15/blob/master/ConsoleAppProject/Images/App03Example1.png)
 
-This giveGiveMarksTesting() method gives every student a random mark between 0 and 101, for testing purposes
+#This giveGiveMarksTesting() method gives every student a random mark between 0 and 101, for testing purposes
 
 ![Example](https://github.com/VincentA55/CO453ConsoleApp15/blob/master/ConsoleAppProject/Images/App03Example2.png)
+
+
+#Web Screenshots
+
+![Web1](https://github.com/VincentA55/CO453ConsoleApp15/blob/master/ConsoleAppProject/Images/App03Web1.png)
+![Web2](https://github.com/VincentA55/CO453ConsoleApp15/blob/master/ConsoleAppProject/Images/App03Web2.png)
 
 ### Results of Unit Testing (44 Marks)
 ![Testing](https://github.com/VincentA55/CO453ConsoleApp15/blob/master/ConsoleAppProject/Images/App03Testing1.png)
