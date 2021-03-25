@@ -20,8 +20,10 @@ The user can:-
 ![Class Diagram](https://github.com/VincentA55/CO453ConsoleApp15/blob/master/ConsoleAppProject/Images/App04ClassDiagram.png)
 ## Testing
 ![Each Feature](https://github.com/VincentA55/CO453ConsoleApp15/blob/master/ConsoleAppProject/Images/App04Demo.png)
+### Unit Testing
+![App04 Unit testing](https://github.com/VincentA55/CO453ConsoleApp15/blob/master/ConsoleAppProject/Images/App04UnitTesting.png)
 ### Black Box Testing
-*to be inserted by the student*
+![Black box testing](https://github.com/VincentA55/CO453ConsoleApp15/blob/master/ConsoleAppProject/Images/App04BBTesting.png)
 ## Evaluation (20 Marks)
 *The student should add five limitations or useful extensions that could be added to the application*
 1. Improvement, Extension or limitation
