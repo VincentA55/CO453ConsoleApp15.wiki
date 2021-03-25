@@ -19,7 +19,7 @@ The user can:-
 ### UML: Class Diagram
 ![Class Diagram](https://github.com/VincentA55/CO453ConsoleApp15/blob/master/ConsoleAppProject/Images/App04ClassDiagram.png)
 ## Testing
-### Screen Shots of Each Feature
+![Each Feature](https://github.com/VincentA55/CO453ConsoleApp15/blob/master/ConsoleAppProject/Images/App04Demo.png)
 ### Black Box Testing
 *to be inserted by the student*
 ## Evaluation (20 Marks)
