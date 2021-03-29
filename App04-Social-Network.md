@@ -26,9 +26,9 @@ The user can:-
 ![Black box testing](https://github.com/VincentA55/CO453ConsoleApp15/blob/master/ConsoleAppProject/Images/App04BBTesting.png)
 ## Evaluation (20 Marks)
 *The student should add five limitations or useful extensions that could be added to the application*
-1. Improvement, Extension or limitation
-2. Improvement, Extension or limitation
-3. Improvement, Extension or limitation
-4. Improvement, Extension or limitation
-5. Improvement, Extension or limitation
+1. Limitation: Posts cannot be edited after being posted
+2. Limitation: Comments should have an author and likes as well
+3. Limitation: When one post is deleted, every other posts number decreases by 1
+4. Extension: Include a log in feature
+5. Improvement: Include lines in between posts to increase readability
 
