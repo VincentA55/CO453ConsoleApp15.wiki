@@ -1,22 +1,20 @@
 # Introduction
-This app will a create a simple 2D game similar to PacMan where the player moves a character around the screen eating, picking up or shooting some item, whilst other actors (objects that also move around) hinder or get in the way of the player's character completing their mission.    
+This app will a create a simple 2D game similar to FlappyBird where the player moves a character to avoid incoming obstacles and increasing their score.     
 
 The app must be developed using Visual Studio, C# and [MonoGame](https://www.monogame.net/) for any suitable platform such as Mobile Phone, Tablet, Games Console or Desktop using IOS, Android, Windows, Linux, PS4, XBox.  If you are working on a Mac with IOS please watch the first 7 minutes of [Getting Started with MonoGame using Visual Studio for Mac](https://www.youtube.com/watch?v=Hxo9A0-qcVo&ab_channel=TheDarksideofMonoGame)
 
-[Please watch the following YouTube Video Series over the Easter Break](https://github.com/BNU-CO453/ConsoleApps15/wiki/Introduction-to-MonoGame)     
+   
 
 Come back from Easter with a selected game outline.   You can start the game from scratch with a new MonogGame project (see the videos for week 9) or take a copy of this 
 
 [ App05 MonoGame Template created by Derek and Andrei by clicking on the **Use this Template** Button](https://github.com/BNU-CO453/App05MonoGame) 
-or    
-[ App05 MonoGame Template for Mac IOS](https://github.com/BNU-CO453/MacApp05Game)
    
 ![MonoGame](https://github.com/BNU-CO453/ConsoleApps15/blob/master/ConsoleAppProject/Images/App05%20MonoGame.jpg)
 # General Requirements (16 Marks) 
 *The student must remove these general features and replace them with a specific game description and list of proposed game features to gain the specified marks.  The deadline is Week 11*
 
 The game must contain the following general features
-1. The player can move a character around the screen to accomplish some objective.
+1. The player can move a character around the screen to accomplish some objective. 
 2. Other moving objects/characters will try to stop the player accomplishing their objective.
 2. As the player proceeds their score can be increased by certain acts.
 3. As the player proceeds their time/health/energy or some other attribute will be decreased by certain acts.
@@ -49,7 +47,7 @@ The majority of the marks > 70% are for a simple working game.
 *At least 4 screen shots Game start, middle and ending (win and lose)*
 ## Game Walkthrough (46 Marks awarded in Testing)
 *A live demonstration or video of winning the game*
-*An live demonstration or video example of loosing the game*
+*An live demonstration or video example of losing the game*
 # Evaluation (20 Marks)
 *The student should add five limitations or useful extensions that could be added to the application*
 1. Improvement, Extension or limitation
