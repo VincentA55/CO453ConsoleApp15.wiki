@@ -2,7 +2,7 @@
 This app will a create a simple 2D game similar to FlappyBird where the player moves a character to avoid incoming obstacles and increasing their score.     
    
 ![MonoGame](https://github.com/VincentA55/CO453ConsoleApp15/blob/master/ConsoleAppProject/Images/App05TitleScreen.png)
-![MonoGame](https://github.com/VincentA55/CO453ConsoleApp15/blob/master/ConsoleAppProject/Images/App05Screen1.png)
+
 # General Requirements (16 Marks) 
 
 *The student must remove these general features and replace them with a specific game description and list of proposed game features to gain the specified marks.  The deadline is Week 11*
@@ -35,6 +35,7 @@ The majority of the marks > 70% are for a simple working game.
 # Game Class Diagram (20 marks)
 *This must be reverse engineered after coding is completed*
 # Game Testing
+![MonoGame](https://github.com/VincentA55/CO453ConsoleApp15/blob/master/ConsoleAppProject/Images/App05Screen1.png)
 ## Example Finished Game
 ![Andrei's 3rd Game](https://github.com/BNU-CO453/ConsoleApps15/blob/master/ConsoleAppProject/Images/App05Template.JPG)
 ## Screen Shots (16 Marks)
