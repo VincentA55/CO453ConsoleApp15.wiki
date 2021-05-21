@@ -31,8 +31,11 @@ The majority of the marks > 70% are for a simple working game.
 # Game Use Case Diagram (20 Marks)
 *This must include all the proposed features, your tutor must mark it in week 11 before coding starts*
 # Use Case Descriptions (20 Marks)
-* Players will position their hands on the key board over the W key for the first player, and the Up Arrow key for the second player
-* 
+* Players will position their hands on the keyboard. Over the W key for the first player, and the Up Arrow key for the second player
+* Using the mouse they will click New Game to start the game
+* Both players will then use either the W key or Up Arrow Key to avoid incoming Pipes
+* Getting hit decreases your score
+* The player with the higher score at the end of 50 seconds is the winner
 
 # Game Class Diagram (20 marks)
 ![](https://github.com/VincentA55/CO453ConsoleApp15/blob/master/ConsoleAppProject/Images/App05GameClassDiagram.png)
