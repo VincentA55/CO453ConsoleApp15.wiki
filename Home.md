@@ -1,4 +1,6 @@
-# Wiki Home Page: Vincent Assolutissimamente ID: 21905331
+# Wiki Home Page
+# Vincent Assolutissimamente 🥇 💯 👍 
+ID: 21905331
 
 ## Course: BSc Software Engineering
 Software engineering is the future and is connected to most industries on earth. It is always changing and challenging, making me look forward for things to come. I am planning on using my programming as an outlet for my creativity and as a career path. I will be specializing in mobile development, specifically Android devices. 
