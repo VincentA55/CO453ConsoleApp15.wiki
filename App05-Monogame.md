@@ -33,13 +33,21 @@ The majority of the marks > 70% are for a simple working game.
 # Use Case Descriptions (20 Marks)
 *This must be created before coding starts and you tutor should mark it before you start coding in week 11*
 # Game Class Diagram (20 marks)
+![](https://github.com/VincentA55/CO453ConsoleApp15/blob/master/ConsoleAppProject/Images/App05GameClassDiagram.png)
+![](https://github.com/VincentA55/CO453ConsoleApp15/blob/master/ConsoleAppProject/Images/App05MenuClassDiagram.png)
+![](https://github.com/VincentA55/CO453ConsoleApp15/blob/master/ConsoleAppProject/Images/App05ButtonClassDiagram.png)
+
+![](https://github.com/VincentA55/CO453ConsoleApp15/blob/master/ConsoleAppProject/Images/App05SpritePlayerClassDiagram.png)
+![](https://github.com/VincentA55/CO453ConsoleApp15/blob/master/ConsoleAppProject/Images/App05SecondarySpritesClassDiagram.png)
+
+
 *This must be reverse engineered after coding is completed*
 # Game Testing
 ## Screen Shots (16 Marks)
 
 ![](https://github.com/VincentA55/CO453ConsoleApp15/blob/master/ConsoleAppProject/Images/App05Screen1.png)
 ![](https://github.com/VincentA55/CO453ConsoleApp15/blob/master/ConsoleAppProject/Images/App05Screen2.png)
-# "Dev mode"
+## "Dev mode"
 By pressing the R key you can toggle information and hitboxes, useful for troubleshooting
 ![](https://github.com/VincentA55/CO453ConsoleApp15/blob/master/ConsoleAppProject/Images/App05Screen3.png)
 ![](https://github.com/VincentA55/CO453ConsoleApp15/blob/master/ConsoleAppProject/Images/App05Screen4.png)
