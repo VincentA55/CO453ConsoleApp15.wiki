@@ -39,6 +39,8 @@ The majority of the marks > 70% are for a simple working game.
 
 ![](https://github.com/VincentA55/CO453ConsoleApp15/blob/master/ConsoleAppProject/Images/App05Screen1.png)
 ![](https://github.com/VincentA55/CO453ConsoleApp15/blob/master/ConsoleAppProject/Images/App05Screen2.png)
+# "Dev mode"
+By pressing the R key you can toggle information and hitboxes, useful for troubleshooting
 ![](https://github.com/VincentA55/CO453ConsoleApp15/blob/master/ConsoleAppProject/Images/App05Screen3.png)
 ![](https://github.com/VincentA55/CO453ConsoleApp15/blob/master/ConsoleAppProject/Images/App05Screen4.png)
 
