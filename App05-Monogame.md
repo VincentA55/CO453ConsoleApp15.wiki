@@ -36,6 +36,9 @@ The majority of the marks > 70% are for a simple working game.
 *This must be reverse engineered after coding is completed*
 # Game Testing
 ![MonoGame](https://github.com/VincentA55/CO453ConsoleApp15/blob/master/ConsoleAppProject/Images/App05Screen1.png)
+![](https://github.com/VincentA55/CO453ConsoleApp15/blob/master/ConsoleAppProject/Images/App05Screen2.png)
+![](https://github.com/VincentA55/CO453ConsoleApp15/blob/master/ConsoleAppProject/Images/App05Screen3.png)
+![](https://github.com/VincentA55/CO453ConsoleApp15/blob/master/ConsoleAppProject/Images/App05Screen4.png)
 ## Example Finished Game
 ![Andrei's 3rd Game](https://github.com/BNU-CO453/ConsoleApps15/blob/master/ConsoleAppProject/Images/App05Template.JPG)
 ## Screen Shots (16 Marks)
