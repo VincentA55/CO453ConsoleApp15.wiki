@@ -5,8 +5,6 @@ This app will a create a simple 2D game similar to FlappyBird where the player m
 
 # General Requirements (16 Marks) 
 
-
-
 The game contains the following general features
 1. The player can move a character around the screen to accomplish some objective. 
 2. Other moving objects/characters will try to stop the player accomplishing their objective.
@@ -26,8 +24,7 @@ The game contains the following general features
 PLEASE GET A GAME WORKING WITH SIMPLE SPRITES FIRST AND THEN ADD ONE OR MORE OF THESE EXTENSIONS.
 The majority of the marks > 70% are for a simple working game.
 # Game Use Case Diagram (20 Marks)
-
-*This must include all the proposed features, your tutor must mark it in week 11 before coding starts*
+![](https://github.com/VincentA55/CO453ConsoleApp15/blob/master/ConsoleAppProject/Images/App05UseCaseDiagram.png)
 # Use Case Descriptions (20 Marks)
 * Players will position their hands on the keyboard. Over the W key for the first player, and the Up Arrow key for the second player
 * Using the mouse they will click New Game to start the game
