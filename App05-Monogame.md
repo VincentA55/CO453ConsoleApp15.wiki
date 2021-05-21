@@ -51,8 +51,8 @@ By pressing the R key you can toggle information and hitboxes, useful for troubl
 *An live demonstration or video example of losing the game*
 # Evaluation (20 Marks)
 *The student should add five limitations or useful extensions that could be added to the application*
-1. Improvement, Extension or limitation
-2. Improvement, Extension or limitation
-3. Improvement, Extension or limitation
-4. Improvement, Extension or limitation
-5. Improvement, Extension or limitation
+1. Improvement : I added a "Dev mode" to assist in development and save time when troubleshooting a new feature being added
+2. Limitation : Number of players is always 2
+3. Limitation : Sprites with animations do not have collision enabled , ie Coins cannot be collected without crashing the game
+4. Extension : I created power up animations and an item but never got around to implementing them, again because of the animation and collisions not working
+5. Extension : The birds are able to shoot projectiles but at the moment they have no uses, other than to show understanding of the code 
