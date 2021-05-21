@@ -46,7 +46,6 @@ The majority of the marks > 70% are for a simple working game.
 ![](https://github.com/VincentA55/CO453ConsoleApp15/blob/master/ConsoleAppProject/Images/App05SecondarySpritesClassDiagram.png)
 
 
-*This must be reverse engineered after coding is completed*
 # Game Testing
 ## Screen Shots (16 Marks)
 
@@ -57,8 +56,9 @@ By pressing the R key you can toggle information and hitboxes, useful for troubl
 ![](https://github.com/VincentA55/CO453ConsoleApp15/blob/master/ConsoleAppProject/Images/App05Screen3.png)
 ![](https://github.com/VincentA55/CO453ConsoleApp15/blob/master/ConsoleAppProject/Images/App05Screen4.png)
 
+![](https://github.com/VincentA55/CO453ConsoleApp15/blob/master/ConsoleAppProject/Images/App05Draw.png)
 
-*At least 4 screen shots Game start, middle and ending (win and lose)*
+
 ## Game Walkthrough (46 Marks awarded in Testing)
 *A live demonstration or video of winning the game*
 *An live demonstration or video example of losing the game*
